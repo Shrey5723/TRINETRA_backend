@@ -1,0 +1,18 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# Generated files
+generated/
+
+# OS
+.DS_Store

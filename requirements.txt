@@ -1,0 +1,10 @@
+# Lightweight requirements for Render Free Tier (512MB RAM)
+# Cloud-only mode using Gemini API
+
+fastapi
+uvicorn[standard]
+python-multipart
+google-generativeai
+opencv-python-headless
+python-dotenv
+pillow
